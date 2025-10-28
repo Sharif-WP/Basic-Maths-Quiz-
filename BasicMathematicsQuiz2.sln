@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 14
+VisualStudioVersion = 14.0.23107.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "BasicMathematicsQuiz2", "BasicMathematicsQuiz2\BasicMathematicsQuiz2.vbproj", "{45E09C34-F5D4-4869-A139-6C9F822336FF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{45E09C34-F5D4-4869-A139-6C9F822336FF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{45E09C34-F5D4-4869-A139-6C9F822336FF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{45E09C34-F5D4-4869-A139-6C9F822336FF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{45E09C34-F5D4-4869-A139-6C9F822336FF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,14 @@
+c:\users\sm\documents\visual studio 2015\Projects\BasicMathematicsQuiz2\BasicMathematicsQuiz2\bin\Debug\BasicMathematicsQuiz2.exe.config
+c:\users\sm\documents\visual studio 2015\Projects\BasicMathematicsQuiz2\BasicMathematicsQuiz2\bin\Debug\BasicMathematicsQuiz2.exe
+c:\users\sm\documents\visual studio 2015\Projects\BasicMathematicsQuiz2\BasicMathematicsQuiz2\bin\Debug\BasicMathematicsQuiz2.pdb
+c:\users\sm\documents\visual studio 2015\Projects\BasicMathematicsQuiz2\BasicMathematicsQuiz2\bin\Debug\BasicMathematicsQuiz2.xml
+c:\users\sm\documents\visual studio 2015\Projects\BasicMathematicsQuiz2\BasicMathematicsQuiz2\obj\Debug\BasicMathematicsQuiz2.vbprojResolveAssemblyReference.cache
+c:\users\sm\documents\visual studio 2015\Projects\BasicMathematicsQuiz2\BasicMathematicsQuiz2\obj\Debug\BasicMathematicsQuiz2.Resources.resources
+c:\users\sm\documents\visual studio 2015\Projects\BasicMathematicsQuiz2\BasicMathematicsQuiz2\obj\Debug\BasicMathematicsQuiz2.vbproj.GenerateResource.Cache
+c:\users\sm\documents\visual studio 2015\Projects\BasicMathematicsQuiz2\BasicMathematicsQuiz2\obj\Debug\BasicMathematicsQuiz2.exe
+c:\users\sm\documents\visual studio 2015\Projects\BasicMathematicsQuiz2\BasicMathematicsQuiz2\obj\Debug\BasicMathematicsQuiz2.xml
+c:\users\sm\documents\visual studio 2015\Projects\BasicMathematicsQuiz2\BasicMathematicsQuiz2\obj\Debug\BasicMathematicsQuiz2.pdb
+G:\Users\Sharif\Documents\Sem 2 2\visualBasic\BasicMathematicsQuiz2ConsoleAppFinal\BasicMathematicsQuiz2\bin\Debug\BasicMathematicsQuiz2.exe.config
+G:\Users\Sharif\Documents\Sem 2 2\visualBasic\BasicMathematicsQuiz2ConsoleAppFinal\BasicMathematicsQuiz2\obj\Debug\BasicMathematicsQuiz2.exe
+G:\Users\Sharif\Documents\Sem 2 2\visualBasic\BasicMathematicsQuiz2ConsoleAppFinal\BasicMathematicsQuiz2\obj\Debug\BasicMathematicsQuiz2.xml
+G:\Users\Sharif\Documents\Sem 2 2\visualBasic\BasicMathematicsQuiz2ConsoleAppFinal\BasicMathematicsQuiz2\obj\Debug\BasicMathematicsQuiz2.pdb
